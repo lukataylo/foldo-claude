@@ -1,0 +1,50 @@
+{
+  "name": "@foldo/mcp",
+  "version": "0.1.0",
+  "description": "Claude / MCP tools that drop new screens (captures, sticky notes, markdown PRDs, images) onto a Foldo board.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "foldo-mcp": "bin/foldo-mcp.mjs"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "plugin.json",
+    "tsconfig.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "tsx": "^4.19.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lukataylo/foldo-claude"
+  },
+  "homepage": "https://foldo.dev",
+  "keywords": [
+    "foldo",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-code",
+    "ai-review",
+    "review-canvas"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://claude.com/schemas/plugin.json",
+  "name": "foldo",
+  "version": "0.1.0",
+  "description": "Drop captures, sticky notes, markdown PRDs, and images onto a Foldo board straight from Claude.",
+  "homepage": "https://foldo.dev",
+  "author": "Foldo",
+  "license": "MIT",
+  "mcp_servers": {
+    "foldo": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/bin/foldo-mcp.mjs"],
+      "env": {
+        "FOLDO_API_URL": "${FOLDO_API_URL:-https://api.foldo.dev}",
+        "FOLDO_TOKEN": "${FOLDO_TOKEN}"
+      }
+    }
+  },
+  "skills": ["skills/foldo.md"]
+}
